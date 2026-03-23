@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #1a1a1a;
+  
+  /* Premium Wedding Palette */
+  --primary: #D4AF37; /* Gold */
+  --secondary: #FADADD; /* Light Pink */
+  --accent: #E6E6FA; /* Soft Purple */
+  --muted: #F5F5F7;
+  
+  --gold-gradient: linear-gradient(135deg, #D4AF37 0%, #F1D382 50%, #D4AF37 100%);
+  --pink-gradient: linear-gradient(135deg, #FADADD 0%, #FFE4E1 100%);
+  --premium-gradient: linear-gradient(135deg, #D4AF37 0%, #FADADD 50%, #E6E6FA 100%);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+  --color-accent: var(--accent);
+  --color-muted: var(--muted);
+  
+  --background-image-gold-btn: var(--gold-gradient);
+  --background-image-premium: var(--premium-gradient);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.glass-morphism {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.text-gold {
+  background: var(--gold-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
